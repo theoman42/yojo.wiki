@@ -1,5 +1,3 @@
-# MVP LIST
-
 ## 1. Rooms/Channels
 
 - Users can create a room
