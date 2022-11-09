@@ -1,16 +1,16 @@
-## 1. Rooms/Channels
-
-- Users can create a room
-- Users can edit room settings
-- Users can view a room
-- Users can delete a room
-
-## 2. Homes/Servers
+## 1. Homes/Servers
 
 - Users can create a server
 - Users can edit server settings
 - Users can view a server
 - Users can delete a server
+
+## 2. Rooms/Channels
+
+- Users can create a room
+- Users can edit room settings
+- Users can view a room
+- Users can delete a room
 
 ## 3. Messaging in Rooms
 
