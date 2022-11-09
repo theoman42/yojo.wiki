@@ -1,4 +1,4 @@
-## 1. Rooms/Servers
+## 1. Home/Servers
 ### CREATE
 - As a logged in user, I would like to make a post so that I can share my day with other people.
 
