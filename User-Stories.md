@@ -61,38 +61,31 @@
 - The new name should render after submission in the home navbar menu
 
 ### DELETE
-- As a logged in user, I want to be able to delete a post of mine.
-- As well the owner of the post can delete any comment on their post
+- As an owner of a home, I want to delete a room.
 
 #### Acceptance Criteria: I should be able to...
-- Click a button on the post associated to the comment to delete the comment 
-- Will only render a delete button if you are the owner of the comment or post
+- Click on the same gears icon next to the room name in the home navbar menu
+- Select delete on the modal that displays.
+- The room should disappear forever.
 
-## 3. Likes
+## 3. Messaging
 ### Create
-- As the user when scrolling through the feed you will be able to click a like button to like a post.
-- Heart icon fills with color  
+- Within a room in any home you have permission to enter, send messages.
 
 ### Read
-- The user will click a number next to the like button to see every other user who liked the post.
-- A post will display the number of likes it has received underneath the image.
+- Within a room in any home you have permission to enter, read all messages.
 
-### Delete
-- The user can click the like button again to dislike the post.
-- Heart removes fill on heart icon
-
-## 4. Followers
+## 4. Game
 
 ### Create
-- Through the explore page, comments, or likes on other's posts, visit a new user's profile and click the follow button.
-- After hitting follow button, button transforms into following icon.
+- Initialize a game of tik tak toe
 
-### Read
-- On any profile, click on the followers or following to display all associated users.
+### Update
+- Select a move within the game.
+- On completion of the game, data to be stored
+- Game will still display
 
-### Delete
-- The user can click the following button.
-- Clicking the button will render a modal to confirm your decision (unfollow, cancel).
-- Selecting unfollow will revert the original following button back to the unfollow state.
-- Cancel will close the modal
+### Delete (Still deliberating)
+- Close out game
+
 
