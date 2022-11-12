@@ -17,6 +17,43 @@ Welcome to the Instagram-Group-Project wiki!
 ### /signup
 - POST: Creates a new user, logins in user, and returns current user's information
 
+## Direct Messaging
+
+### /me/dm
+- Get: Get all active direct messaging channels
+- Post: Create new direct messaging channel
+
+### /me/dm/:dmId
+- Get: Get all messages corresponding to dmId
+- Post: Send a message
+- Delete: Delete direct messaging Channel
+
+## Home Endpoints
+
+### /home
+- Get: Get all Homes (for explore page)
+- Post: Create new room
+
+### /home/:homeId
+- Put: Update new room
+- Delete: Delete existing room
+
+### /home/:homeId/room/
+- Get: Get all rooms associated with room
+- Post: Create new room
+
+### /home/:homeId/room/:roomId
+- Put: Update new room
+- Delete: Delete existing room
+
+### /home/:homeId/room/:roomId/messages
+- Get: Get all messages associated with room
+- Post: Send a new message
+
+## Game State Endpoints
+
+
+
 
 
 
