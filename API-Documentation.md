@@ -4,7 +4,7 @@ Welcome to the Instagram-Group-Project wiki!
 ## API Documentation
 
 
-## All endpoints that require authentication
+## Session Endpoints
 
 ### /me
 - GET: Returns current user's information
@@ -17,7 +17,7 @@ Welcome to the Instagram-Group-Project wiki!
 ### /signup
 - POST: Creates a new user, logins in user, and returns current user's information
 
-### /me/
+
 
 
 
