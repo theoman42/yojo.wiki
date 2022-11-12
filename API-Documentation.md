@@ -50,7 +50,11 @@ Welcome to the Instagram-Group-Project wiki!
 - Get: Get all messages associated with room
 - Post: Send a new message
 
-## Game State Endpoints
+### /home/:homeId/room/:roomId/gameState
+- Get: Get Current State of Game
+- Post: Create new game
+- Put: Update the state of Game
+
 
 
 
