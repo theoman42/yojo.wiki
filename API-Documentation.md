@@ -17,6 +17,16 @@ Welcome to the Instagram-Group-Project wiki!
 ### /signup
 - POST: Creates a new user, logins in user, and returns current user's information
 
+
+## User Endpoints
+
+### /users
+- Get: Get all users
+
+### /users/:userId
+- Get: Get user
+
+
 ## Direct Messaging
 
 ### /me/dm
@@ -30,27 +40,31 @@ Welcome to the Instagram-Group-Project wiki!
 
 ## Home Endpoints
 
-### /home
+### /homes
 - Get: Get all Homes (for explore page)
 - Post: Create new room
 
-### /home/:homeId
+### /homes/:homeId
 - Put: Update new room
 - Delete: Delete existing room
 
-### /home/:homeId/room/
+### /homes/:homeId/rooms/
 - Get: Get all rooms associated with room
 - Post: Create new room
 
-### /home/:homeId/room/:roomId
+### /homes/:homeId/rooms/:roomId
 - Put: Update new room
 - Delete: Delete existing room
 
-### /home/:homeId/room/:roomId/messages
+### /homes/:homeId/rooms/:roomId/users
 - Get: Get all messages associated with room
 - Post: Send a new message
 
-### /home/:homeId/room/:roomId/gameState
+### /homes/:homeId/rooms/:roomId/messages
+- Get: Get all messages associated with room
+- Post: Send a new message
+
+### /homes/:homeId/rooms/:roomId/gameState
 - Get: Get Current State of Game
 - Post: Create new game
 - Put: Update the state of Game
