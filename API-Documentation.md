@@ -5,3 +5,6 @@ Welcome to the Instagram-Group-Project wiki!
 
 ## All endpoints that require authentication
 
+### /me
+
+
